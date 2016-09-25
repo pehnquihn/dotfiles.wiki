@@ -2,7 +2,7 @@
 Home of Matthew Wahner's Linux dotfiles. Idea for this repository came from [here](https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/). A shortened explanation on how to create, update, and checkout a repository will be explained below.
 ##Create
 First create a new repository on GitHub to hold your dotfiles. Then clone into it, making sure it is bare, its working directory is your $HOME, and that it is created in an appropriate directory.  
-`git clone --bare <git repo url> $HOME/.dot-cfg`  
+`git clone --bare http://github.com/pehnquihn/dotfiles.git $HOME/.dot-cfg`  
 Next, create an alias to communicate to the new git repository.  
 `alias config='/usr/bin/git --git-dir=$HOME/.dot-cfg/ --work-tree=$HOME`  
 Ensure only added files are tracked.  

@@ -11,7 +11,7 @@ Add this line to your .bashrc so you can always use the config alias.
 `alias config='/usr/bin/git --git-dir=$HOME/.dot-cfg/ --work-tree=$HOME'`  
 ##Install On A New System
 Create the config alias.  
-`alias config='/usr/bin/git --git-dir=$HOME/.dot-cfg/ --work-tree=$HOME`  
+`alias config='/usr/bin/git --git-dir=$HOME/.dot-cfg/ --work-tree=$HOME'`  
 Now clone the repository.  
 `git clone --bare <git repo url> $HOME/.dot-cfg`  
 Ensure only added files are tracked.  

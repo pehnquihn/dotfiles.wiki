@@ -13,7 +13,7 @@ Add this line to your .bashrc so you can always use the config alias.
 Create the config alias.  
 `alias config='/usr/bin/git --git-dir=$HOME/.dot-cfg/ --work-tree=$HOME'`  
 Now clone the repository.  
-`git clone --bare <git repo url> $HOME/.dot-cfg`  
+`git clone --bare http://github.com/pehnquihn/dotfiles.git $HOME/.dot-cfg`  
 Ensure only added files are tracked.  
 `config config --local status.showUntrackedFiles no`  
 Now checkout the dotfiles.  

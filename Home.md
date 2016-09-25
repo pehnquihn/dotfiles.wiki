@@ -19,5 +19,3 @@ Ensure only added files are tracked.
 Now checkout the dotfiles.  
 `config checkout`  
 This step might fail, you must either backup or remove any existing dotfiles that the repository is trying to add to your $HOME directory.  
-Run this to automatically clone the dotfiles.  
-`curl -Lks https://goo.gl/fGr5mu | /bin/bash`

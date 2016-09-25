@@ -19,3 +19,5 @@ Ensure only added files are tracked.
 Now checkout the dotfiles.  
 `config checkout`  
 This step might fail, you must either backup or remove any existing dotfiles that the repository is trying to add to your $HOME directory.  
+Run this to automatically clone the dotfiles.  
+`curl https://gist.githubusercontent.com/pehnquihn/180acd902e2b66d2366fd36fab5d2ae0/raw/f66890a094d53ee1ab294c99dc828acf22419b6d/install.sh | /bin/bash`
